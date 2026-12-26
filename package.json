@@ -1,0 +1,7 @@
+{
+  "name": "gangio-bot-starter",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.4.0" },
+  "scripts": { "start": "node --env-file=.env ping-bot.mjs" }
+}
